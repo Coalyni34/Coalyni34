@@ -54,7 +54,6 @@ I don't build empires. I build tools that make the world freer.
 |---------|-------------|--------|
 | **Forest Messenger** | P2P messenger with I2P and BitTorrent | 🟡 Active development |
 | **Forest Tracker** | I2P tracker deployment utility | 🟡 Planned |
-| **Forestgram** | Telegram client with censorship bypass | 🟡 Planned |
 
 ---
 
